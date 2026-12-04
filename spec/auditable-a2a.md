@@ -3,7 +3,7 @@
 - **URI:** `https://timberlandchapel.com/a2a/extensions/auditable-a2a/0.1`
 - **Type:** Profile Extension
 - **Version:** `auditable-a2a/0.1` (Draft)
-- **Builds on:** Agent2Agent (A2A) Protocol 1.0.0 [A2A]; Auditable MCP `auditable-mcp/0.4` [a-MCP]
+- **Builds on:** Agent2Agent (A2A) Protocol 1.0.0 [A2A]; Auditable MCP `auditable-mcp/0.5` [a-MCP], with events at `auditable-mcp/0.4` (§4.1)
 - **Author:** [Satoshi Imai](https://github.com/SatoshiImai)
 
 ## Abstract
@@ -678,7 +678,7 @@ Records sealed into the Client's ledger are read by another organization than th
 ## 15. Relationship to Other Specifications
 
 - **A2A 1.0.0** [A2A] - Used unmodified. The extension is a Profile Extension. It annotates `TASK_STATE_AUTH_REQUIRED` through `metadata` and adds no state, field, or method to the core.
-- **Auditable MCP (`auditable-mcp/0.4`)** [a-MCP] - Normative for events, Attempt Responses, levels, countersignature, canonicalization, chaining, key registries, and the reason vocabulary. §6 of this specification is an additional binding of a-MCP's exchange. It differs from a-MCP in:
+- **Auditable MCP (`auditable-mcp/0.5`; events at `auditable-mcp/0.4`, §4.1)** [a-MCP] - Normative for events, Attempt Responses, levels, countersignature, canonicalization, chaining, key registries, and the reason vocabulary. §6 of this specification is an additional binding of a-MCP's exchange. It differs from a-MCP in:
   - the version fixed by the URI, with `attempt: "request"` and no capability object (§4.1)
   - the session's scope, a Task rather than a `tools/call`, and its binding to the Task by `taskId` (§5.1, §5.2)
   - the session's end, learned from a message, and the outcomes sealed after it (§5.4)
@@ -823,7 +823,7 @@ The capture can be reproduced from the Python SDK's checkout with `make walk CAS
 
 - **[A2A]** Agent2Agent (A2A) Protocol Specification, Version 1.0.0, <https://a2a-protocol.org/v1.0.0/specification/>
 - **[A2A-EXT]** A2A, "Extensions", Version 1.0.0, <https://a2a-protocol.org/v1.0.0/topics/extensions/>
-- **[a-MCP]** Auditable MCP, `auditable-mcp/0.4`, <https://github.com/SatoshiImai/mcp-audit-extension>
+- **[a-MCP]** Auditable MCP, `auditable-mcp/0.5`, <https://github.com/SatoshiImai/mcp-audit-extension>
 - **[JSON-SCHEMA]** JSON Schema: A Media Type for Describing JSON Documents, draft 2020-12, <https://json-schema.org/draft/2020-12/json-schema-core>
 - **[RFC2119]** RFC 2119, Key words for use in RFCs to Indicate Requirement Levels, <https://www.rfc-editor.org/rfc/rfc2119>
 - **[RFC7517]** RFC 7517, JSON Web Key (JWK), <https://www.rfc-editor.org/rfc/rfc7517>

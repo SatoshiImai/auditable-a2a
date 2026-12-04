@@ -14,7 +14,7 @@ It is an A2A extension in the sense of A2A §4.6, identified by the URI
 `https://timberlandchapel.com/a2a/extensions/auditable-a2a/0.1`, declared under `capabilities.extensions` in the
 Agent Card and activated per request through the `A2A-Extensions` service parameter. The record format,
 canonicalization, signatures, and ledger chaining are those of [Auditable MCP](https://github.com/SatoshiImai/mcp-audit-extension)
-(`auditable-mcp/0.4`): this extension carries a-MCP's guarantee, "no unrecorded act", from the tool boundary to the
+(`auditable-mcp/0.5`, with events at `auditable-mcp/0.4`): this extension carries a-MCP's guarantee, "no unrecorded act", from the tool boundary to the
 delegation boundary.
 
 **Opacity is kept.** A2A lets an agent complete a task without exposing its internal state, memory, or tools. The
@@ -72,7 +72,7 @@ official A2A SDK - and has both SDKs' verifiers check the Client's ledger. The e
 
 ## Status
 
-Draft - `auditable-a2a/0.1`, over A2A 1.0.0 and `auditable-mcp/0.4`. Breaking changes are possible in later versions, each under its own URI. Feedback is welcome as [GitHub issues](https://github.com/SatoshiImai/auditable-a2a/issues).
+Draft - `auditable-a2a/0.1`, over A2A 1.0.0 and `auditable-mcp/0.5`, with events at `auditable-mcp/0.4`. Breaking changes are possible in later versions, each under its own URI. Feedback is welcome as [GitHub issues](https://github.com/SatoshiImai/auditable-a2a/issues).
 
 ## Author & License
 
